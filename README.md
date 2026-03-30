@@ -1,5 +1,7 @@
 # Tinker-RFT-Qwen-Quickstart
 
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20this%20project-ff5f5f?logo=ko-fi&logoColor=white)](https://ko-fi.com/kiki_ai)
+
 A minimal, self-contained implementation of **Reinforcement Learning from Verifiable Rewards (RLVR)** on **Qwen3-4B-Instruct** for grade-school math reasoning, powered by the [Tinker](https://tinker.sh) training API.
 
 ## Results
@@ -70,3 +72,9 @@ Advantages are standardized per group: `adv = (r - mean) / std`.
 | `Tinker_RFT.ipynb` | Colab notebook (recommended entry point) |
 | `Tinker_RFT.py` | Equivalent standalone Python script |
 | `results.png` | Training log and final eval output |
+
+## ☕ Support
+
+If this research has been useful or interesting, consider buying me a coffee. I love tinkering with ML, and your support helps me keep experimenting.
+
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/kiki_ai)
